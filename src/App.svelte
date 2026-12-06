@@ -40,7 +40,7 @@
   <IntersectionObserver element={about_element} bind:intersecting={is_about_in_viewpoint} rootMargin="-50% 0px">
     <div bind:this={about_element} class="about page">
       <Block title={"Basic Info"} content={
-        名前：松下 意悟<br> \
+        "名前：松下 意悟<br> \
         所属：NTTドコモビジネス株式会社<br> \
         お仕事キーワード：OpenStack, Private Cloud"
       } />
