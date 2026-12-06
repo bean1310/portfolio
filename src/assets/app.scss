@@ -58,7 +58,7 @@
   
   .banner {
     --banner-background: #{color.change($dark_bannerBackgroundColor, $alpha: 1)};
-    --banner-glass-background: #{color.change($dark_bannerBackgroundColor, $alpha: 0.8)};
+    --banner-glass-background: #{color.change($dark_bannerBackgroundColor, $alpha: 0.75)};
     --banner-highlight: rgba(255, 255, 255, 0.1);
     --banner-edge: rgba(255, 255, 255, 0.15);
 
@@ -99,7 +99,7 @@
 
     .banner {
       --banner-background: #{color.change($light_bannerBackgoundColor, $alpha: 1)};
-      --banner-glass-background: #{color.change($light_bannerBackgoundColor, $alpha: 0.8)};
+      --banner-glass-background: #{color.change($light_bannerBackgoundColor, $alpha: 0.75)};
       --banner-highlight: rgba(255, 255, 255, 0.6);
       --banner-edge: rgba(0, 0, 0, 0.12);
     }
