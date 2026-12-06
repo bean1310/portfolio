@@ -40,15 +40,15 @@
   <IntersectionObserver element={about_element} bind:intersecting={is_about_in_viewpoint} rootMargin="-50% 0px">
     <div bind:this={about_element} class="about page">
       <Block title={"Basic Info"} content={
-        "（よく使う）ハンドルネーム：BEAN<br> \
-        所属：NTT Communications<br> \
-        お仕事キーワード：OpenStack, Private Cloud"
+        "名前：松下 意悟<br> \
+        所属：NTTドコモビジネス株式会社<br> \
+        お仕事キーワード：OpenStack, IaaS, Virtualization"
       } />
       <Block
-        title="SNS"
+        title="Social Media"
         content='
           X：<a href="https://x.com/0x0000_051e" target="_blank" rel="noopener">@0x0000_051e</a><br>
-          GitHub：<a href="https://github.com/bean1310" target="_blank" rel="noopener">BEAN</a><br>
+          GitHub：<a href="https://github.com/bean1310" target="_blank" rel="noopener">MATSUSHITA Isato</a><br>
           読書メータ：<a href="https://bookmeter.com/users/653057" target="_blank" rel="noopener">BEAN</a><br>
           KeyBase：<a href="https://keybase.io/bean_comp" target="_blank" rel="noopener">BEAN</a>
         '
