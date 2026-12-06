@@ -42,7 +42,7 @@
       <Block title={"Basic Info"} content={
         "名前：松下 意悟<br> \
         所属：NTTドコモビジネス株式会社<br> \
-        お仕事キーワード：OpenStack, Private Cloud"
+        お仕事キーワード：OpenStack, IaaS, Virtualization"
       } />
       <Block
         title="Social Media"
