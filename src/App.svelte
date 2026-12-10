@@ -34,27 +34,27 @@
   let is_about_in_viewpoint = false;
   let is_home_in_viewpoint = false;
   let is_works_in_viewpoint = false;
-  let contentName = 'home';
+  let contentName = 'Home';
 
   $: if (is_about_in_viewpoint) {
-    contentName = 'about'
+    contentName = 'About'
   }
 
   $: if (is_home_in_viewpoint) {
-    contentName = 'home'
+    contentName = 'Home'
   }
 
   $: if (is_works_in_viewpoint) {
-    contentName = 'works'
+    contentName = 'Works'
   }
 </script>
 
 <main>
   <div class="banner">
-    <p id="header">{labels[contentName]}</p>
+    <p id="header">{contentName}</p>
     <div class="language-toggle" role="group" aria-label={language === 'ja' ? '表示言語' : 'Display language'}>
-      <button type="button" lang="ja" aria-pressed={language === 'ja'} onclick={() => setLanguage('ja')}>日本語</button>
-      <button type="button" lang="en" aria-pressed={language === 'en'} onclick={() => setLanguage('en')}>English</button>
+      <button type="button" lang="ja" aria-label="日本語" aria-pressed={language === 'ja'} onclick={() => setLanguage('ja')}><span aria-hidden="true">JA</span></button>
+      <button type="button" lang="en" aria-label="English" aria-pressed={language === 'en'} onclick={() => setLanguage('en')}><span aria-hidden="true">EN</span></button>
     </div>
   </div>
   <div id="contents">

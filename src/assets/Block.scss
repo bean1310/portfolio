@@ -54,6 +54,6 @@ h2 {
 
 @media screen and (max-width: 1024px) {
     #box {
-        width: 90%;
+        width: min(90%, calc(100% - 36px));
     }
 }
