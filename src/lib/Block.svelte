@@ -11,7 +11,7 @@
     <div id="content">
         
         {#if image != undefined}
-            <img class="textbox-contents" src={image} />
+            <img class="textbox-contents" src={image} alt="" />
         {/if}
 
         {#if subTitle != undefined}

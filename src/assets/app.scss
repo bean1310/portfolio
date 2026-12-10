@@ -106,3 +106,43 @@
       font-size: 14px;
     }
   }
+/* Keep the section name centered independently of the language controls. */
+.banner .language-toggle {
+  position: absolute;
+  inset-inline-end: clamp(1rem, 4vw, 3rem);
+  inset-block-start: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  gap: 0.25rem;
+}
+
+.language-toggle button {
+  padding: 0.4rem 0.65rem;
+  min-height: 44px;
+  border: 1px solid currentColor;
+  border-radius: 0.35rem;
+  font: inherit;
+  color: inherit;
+  background: transparent;
+  cursor: pointer;
+}
+
+.language-toggle button[aria-pressed='true'] {
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.language-toggle button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 2px;
+}
+
+@media screen and (max-width: 600px) {
+  .banner .language-toggle {
+    position: static;
+    transform: none;
+    justify-content: center;
+    padding: 0 0 0.65rem;
+  }
+}
